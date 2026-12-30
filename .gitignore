@@ -1,0 +1,6 @@
+.env
+__pycache__/
+venv/
+*.db
+langchain_rag_db/
+rag_langchain_env/
